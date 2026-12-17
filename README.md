@@ -23,6 +23,22 @@ The system supports review analysis, issue detection, urgency classification, AI
 - **Branch-Level Analytics:** Displays review trends and complaint patterns across branches.
 - **Impact Measurement:** Compares complaint share before and after a completed action using 14-day windows.
 - **CSV Export:** Exports action tracking data for reporting.
+## Application Screenshots
+
+### 1. Main Dashboard
+![Main Dashboard](screenshots/01_dashboard.webp)
+
+### 2. Review Analysis
+![Review Analysis](screenshots/04_review_analysis.webp)
+
+### 3. AI Response & Human Approval
+![AI Response and Approval](screenshots/02_ai_response_approval.webp)
+
+### 4. Business Action Tracker
+![Business Action Tracker](screenshots/03_action_tracker.webp)
+
+
+  
 
 ## System Architecture
 
